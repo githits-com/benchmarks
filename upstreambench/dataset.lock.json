@@ -1,0 +1,189 @@
+{
+  "package": "githits/upstream-bench",
+  "ref": "v1.0.2",
+  "digest": "sha256:303339cce4d83dea8d5b786b6f3d57f7f13256b8418fc8d57b498136a898d2d8",
+  "registry_version": "1.0.0",
+  "revision": 1,
+  "tasks": {
+    "ai-sdk-mcp-tool-session": {
+      "digest": "sha256:475d559457e35f6d84d834a8e0b2551e9ca086e62a1fc603c3a8b1091dfd08cb",
+      "language": "typescript",
+      "package": "githits/upstreambench-ai-sdk-mcp-tool-session"
+    },
+    "akka-persisted-account": {
+      "digest": "sha256:848a48b9335eabc5ee38943706ee768417b83a984398308b4cfe9248b1661364",
+      "language": "csharp",
+      "package": "githits/upstreambench-akka-persisted-account"
+    },
+    "bullmq-report-flow": {
+      "digest": "sha256:690bec5ac3afa421cda4c3d24a676814261f85d2aeb5c79b93ab551bbddfbac2",
+      "language": "typescript",
+      "package": "githits/upstreambench-bullmq-report-flow"
+    },
+    "clickhouse-cohort-report": {
+      "digest": "sha256:2121fc4b4b158ed0a30ed322e726c8a7077eeae9fcc39dde998e6360cebd006b",
+      "language": "go",
+      "package": "githits/upstreambench-clickhouse-cohort-report"
+    },
+    "clickhouse-idempotent-ingest": {
+      "digest": "sha256:6c8063e6a82ae102e5496ac002898854386d086a8c19c78e6b15f11c39aae660",
+      "language": "rust",
+      "package": "githits/upstreambench-clickhouse-idempotent-ingest"
+    },
+    "dagster-partitioned-config-asset": {
+      "digest": "sha256:e23b44b0e38eadcedc917798a88293fcb8fed4d3ee87555ea6ecab998a11ef10",
+      "language": "python",
+      "package": "githits/upstreambench-dagster-partitioned-config-asset"
+    },
+    "dgs-async-loader-metrics": {
+      "digest": "sha256:635113854db946f66afbde950f649ed80e5d260e7a49b44edd93d3fae5997126",
+      "language": "java",
+      "package": "githits/upstreambench-dgs-async-loader-metrics"
+    },
+    "dgs-loader-decoration": {
+      "digest": "sha256:6d8f96b2a9aa719eb5a08c74d38d8c058507602ca5737f84e827d9d2e0fbcd1c",
+      "language": "java",
+      "package": "githits/upstreambench-dgs-loader-decoration"
+    },
+    "drizzle-pglite-ledger": {
+      "digest": "sha256:070a2bb56b0a4f5582d3b27305bc83e7a1151175506100fb84cbec4ea9834f00",
+      "language": "typescript",
+      "package": "githits/upstreambench-drizzle-pglite-ledger"
+    },
+    "duckdb-polars-typed-upsert": {
+      "digest": "sha256:e90564c75cd3324d78f1c3dbc35a7358e55d25c4d936811aecd559b7fb0e1def",
+      "language": "python",
+      "package": "githits/upstreambench-duckdb-polars-typed-upsert"
+    },
+    "elastic-bulk-ingest-outcomes": {
+      "digest": "sha256:b30014dc3ed7f0bad17556d947860166beaa071aa0ef62f4745666c2ba1f216e",
+      "language": "csharp",
+      "package": "githits/upstreambench-elastic-bulk-ingest-outcomes"
+    },
+    "graphql-partial-batch-failures": {
+      "digest": "sha256:ec26274450c041e8edaaae0f11d6629ef5f9003681b22611b605aea449f6ba4d",
+      "language": "java",
+      "package": "githits/upstreambench-graphql-partial-batch-failures"
+    },
+    "graphql-reactor-context": {
+      "digest": "sha256:30ace2b5bf8305ac5799b97e4291c6c0728efb9d1ddb5b282a1053b566c5f6d2",
+      "language": "java",
+      "package": "githits/upstreambench-graphql-reactor-context"
+    },
+    "graphql-request-isolation": {
+      "digest": "sha256:43b3fff8601cfc2bf12254c1e1cb0aadc44183cee3f17b4a5d8251c9b63eda8b",
+      "language": "java",
+      "package": "githits/upstreambench-graphql-request-isolation"
+    },
+    "hf-chat-template-loss-mask": {
+      "digest": "sha256:e0172bd60bca55424b3a4f8b05ad808a30debe5f0064d42c0d50fd38e1d1430e",
+      "language": "python",
+      "package": "githits/upstreambench-hf-chat-template-loss-mask"
+    },
+    "hotchocolate-keyset-connection": {
+      "digest": "sha256:b4ae5e9f50f0ea5f574b6374880d290ce20b4bb5079dd2f748be31846e40798f",
+      "language": "csharp",
+      "package": "githits/upstreambench-hotchocolate-keyset-connection"
+    },
+    "hotchocolate-mutation-concurrency": {
+      "digest": "sha256:1a2d47be5be3276fa66a1032b3fa1e39e71f05fa8d07c47bdd8c3b0a5fbac9e7",
+      "language": "csharp",
+      "package": "githits/upstreambench-hotchocolate-mutation-concurrency"
+    },
+    "hotchocolate-order-status-stream": {
+      "digest": "sha256:4ff24f75019f8ab19c776887632e78a6264468346e6672ab0b0e4a13abeb1053",
+      "language": "csharp",
+      "package": "githits/upstreambench-hotchocolate-order-status-stream"
+    },
+    "langgraph-tool-approval-resume": {
+      "digest": "sha256:718b2bfd95ded3144564972f7cdb4bcc4da786a99cefcbb7d5d493e6c0aeda86",
+      "language": "python",
+      "package": "githits/upstreambench-langgraph-tool-approval-resume"
+    },
+    "marten-tenant-directory": {
+      "digest": "sha256:931afb0c197f2a44d91876c4e9a81dc0fdd4ea2b3dae6596136277f744b45f1b",
+      "language": "csharp",
+      "package": "githits/upstreambench-marten-tenant-directory"
+    },
+    "meilisearch-atomic-reindex": {
+      "digest": "sha256:26887c21ed0bd4b03cf2085b28e457051312319a224fa4c437d2d22abcb70b4f",
+      "language": "go",
+      "package": "githits/upstreambench-meilisearch-atomic-reindex"
+    },
+    "nats-jetstream-poison-handling": {
+      "digest": "sha256:8569ede1850508cef33eb408abe00d9de7cef3b7f96c9a58367545410886ac9d",
+      "language": "rust",
+      "package": "githits/upstreambench-nats-jetstream-poison-handling"
+    },
+    "nats-kv-revision-registry": {
+      "digest": "sha256:1b645a55b453d3dc7938e4e73e9b4cea838762cdd91eb25ff6c924471661c9db",
+      "language": "go",
+      "package": "githits/upstreambench-nats-kv-revision-registry"
+    },
+    "pingora-failover-proxy": {
+      "digest": "sha256:f7590f6b7876380b9e3fede7ac8736f801f7c0eb3a64a0a60478d786243bb615",
+      "language": "rust",
+      "package": "githits/upstreambench-pingora-failover-proxy"
+    },
+    "pydantic-ai-validated-output": {
+      "digest": "sha256:46a3cca17e260e187f1d384ba9995930a70ee96a806f96945bead6848dc4ab50",
+      "language": "python",
+      "package": "githits/upstreambench-pydantic-ai-validated-output"
+    },
+    "qdrant-filtered-scroll": {
+      "digest": "sha256:968f9f1072c42ef28fcf059a2a383811133c868cdf3a7ff7cd72e2a237638870",
+      "language": "rust",
+      "package": "githits/upstreambench-qdrant-filtered-scroll"
+    },
+    "reactor-mapped-batching": {
+      "digest": "sha256:28d99ce9404518a99b4f12374bd68f0d665098a821de80502d2fac4ccdfdd334",
+      "language": "java",
+      "package": "githits/upstreambench-reactor-mapped-batching"
+    },
+    "s3-multipart-resumable-upload": {
+      "digest": "sha256:f9c06b0ca9b4eea252b6a7d7e733102cc23a2c77294cd1c460fb871bed1c1608",
+      "language": "rust",
+      "package": "githits/upstreambench-s3-multipart-resumable-upload"
+    },
+    "sentry-axum-trace-propagation": {
+      "digest": "sha256:43e4c050636755a0dc77b45f39228b57b4abcaf447306fe21ed4af60b56846b3",
+      "language": "rust",
+      "package": "githits/upstreambench-sentry-axum-trace-propagation"
+    },
+    "sentry-otel-request-errors": {
+      "digest": "sha256:b162b1f02f52978cb0df91143c8fc11eaed29aa0ac52bccd11a4a5a218df510d",
+      "language": "go",
+      "package": "githits/upstreambench-sentry-otel-request-errors"
+    },
+    "supabase-postgrest-counted-pages": {
+      "digest": "sha256:88d03fecf79867e02c8a4fdd738884beb363394525ecee9441e2a4f30a06b888",
+      "language": "typescript",
+      "package": "githits/upstreambench-supabase-postgrest-counted-pages"
+    },
+    "supabase-ssr-session-cookies": {
+      "digest": "sha256:28d8e2e552cbdec2a423ca8ea0fd8acce2c5bad9c134b0eae32a2d46cbab60e6",
+      "language": "typescript",
+      "package": "githits/upstreambench-supabase-ssr-session-cookies"
+    },
+    "temporal-checkpointed-import": {
+      "digest": "sha256:bc25e9a438852c46ccd7f0c86e7eb11a689ba6047e6070abf6dae4c0ea5af62f",
+      "language": "python",
+      "package": "githits/upstreambench-temporal-checkpointed-import"
+    },
+    "temporal-rotating-payload-codec": {
+      "digest": "sha256:ca10c7bf22dada9d1896dc1a2911183338c8aa1bc8ab4aec9660a107bc1b54f3",
+      "language": "go",
+      "package": "githits/upstreambench-temporal-rotating-payload-codec"
+    },
+    "temporal-signal-batching-can": {
+      "digest": "sha256:c1f33d73803b0375bf506380fb1fadd0914d592c9efa69c776de605774d7edc7",
+      "language": "go",
+      "package": "githits/upstreambench-temporal-signal-batching-can"
+    },
+    "tus-resumable-upload": {
+      "digest": "sha256:b148e7afe02ec38b0cb0dd637210fe7f5ec3bbd873d70ec2601f9072bd992430",
+      "language": "typescript",
+      "package": "githits/upstreambench-tus-resumable-upload"
+    }
+  }
+}

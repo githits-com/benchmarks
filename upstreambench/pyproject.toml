@@ -1,0 +1,9 @@
+[project]
+name = "upstreambench"
+version = "0.1.0"
+description = "Reproducible Harbor tasks for evaluating GitHits with coding agents"
+requires-python = ">=3.12,<3.14"
+dependencies = ["harbor==0.27.0"]
+
+[tool.uv]
+package = false

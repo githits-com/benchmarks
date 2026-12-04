@@ -1,0 +1,150 @@
+{
+  "dataset": "githits/upstream-bench",
+  "ref": "v1.0.2",
+  "digest": "sha256:303339cce4d83dea8d5b786b6f3d57f7f13256b8418fc8d57b498136a898d2d8",
+  "runs": 3,
+  "trial_count": 432,
+  "pair_count": 216,
+  "by_harness": {
+    "codex": {
+      "three_run_task_means": {
+        "clean_pairs": 108,
+        "task_coverage": 36,
+        "cost": {
+          "baseline": 13.979054933333332,
+          "githits": 12.042012933333337,
+          "savings_pct": 13.85674503203418
+        },
+        "agent_time": {
+          "baseline": 13808.127431999997,
+          "githits": 13045.505975666665,
+          "savings_pct": 5.522989703629011
+        }
+      },
+      "by_run": {
+        "1": {
+          "clean_pairs": 36,
+          "task_coverage": 36,
+          "cost": {
+            "baseline": 14.315492800000003,
+            "githits": 12.285513199999997,
+            "savings_pct": 14.180298424655035
+          },
+          "agent_time": {
+            "baseline": 14215.983158000003,
+            "githits": 13096.756426999998,
+            "savings_pct": 7.873016720409964
+          }
+        },
+        "2": {
+          "clean_pairs": 36,
+          "task_coverage": 36,
+          "cost": {
+            "baseline": 14.0513088,
+            "githits": 12.1157276,
+            "savings_pct": 13.775095455876674
+          },
+          "agent_time": {
+            "baseline": 13753.909541,
+            "githits": 13271.170967,
+            "savings_pct": 3.509828042426566
+          }
+        },
+        "3": {
+          "clean_pairs": 36,
+          "task_coverage": 36,
+          "cost": {
+            "baseline": 13.570363200000005,
+            "githits": 11.724798,
+            "savings_pct": 13.599969085573216
+          },
+          "agent_time": {
+            "baseline": 13454.489597,
+            "githits": 12768.590533,
+            "savings_pct": 5.097919613040814
+          }
+        }
+      },
+      "solved": {
+        "baseline": 108,
+        "githits-cli": 108
+      },
+      "pair_coverage": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 36
+      }
+    },
+    "claude": {
+      "three_run_task_means": {
+        "clean_pairs": 108,
+        "task_coverage": 36,
+        "cost": {
+          "baseline": 39.17175386666667,
+          "githits": 34.26950200000001,
+          "savings_pct": 12.514762252803413
+        },
+        "agent_time": {
+          "baseline": 11386.390230999996,
+          "githits": 9673.458622333332,
+          "savings_pct": 15.043675597935557
+        }
+      },
+      "by_run": {
+        "1": {
+          "clean_pairs": 36,
+          "task_coverage": 36,
+          "cost": {
+            "baseline": 39.75904739999999,
+            "githits": 34.10943279999999,
+            "savings_pct": 14.209632698594287
+          },
+          "agent_time": {
+            "baseline": 11397.557001,
+            "githits": 9592.527571999999,
+            "savings_pct": 15.836985319236662
+          }
+        },
+        "2": {
+          "clean_pairs": 36,
+          "task_coverage": 36,
+          "cost": {
+            "baseline": 40.609109,
+            "githits": 34.6399542,
+            "savings_pct": 14.69905385020882
+          },
+          "agent_time": {
+            "baseline": 12311.450936999998,
+            "githits": 10119.804577,
+            "savings_pct": 17.801690241183287
+          }
+        },
+        "3": {
+          "clean_pairs": 36,
+          "task_coverage": 36,
+          "cost": {
+            "baseline": 37.1471052,
+            "githits": 34.059119,
+            "savings_pct": 8.312858252007205
+          },
+          "agent_time": {
+            "baseline": 10450.162755,
+            "githits": 9308.043717999999,
+            "savings_pct": 10.929198556774056
+          }
+        }
+      },
+      "solved": {
+        "baseline": 108,
+        "githits-cli": 108
+      },
+      "pair_coverage": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 36
+      }
+    }
+  }
+}
