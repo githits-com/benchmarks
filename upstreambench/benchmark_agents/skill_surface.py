@@ -14,6 +14,9 @@ def register_and_verify(profile, source, expected, logs_dir):
     if profile == "claude":
         root = '"${CLAUDE_CONFIG_DIR:?}/skills"'
         other_roots = '"$HOME/.claude/skills" "$PWD/.claude/skills"'
+    elif profile in ("fx-deepseek", "fx-ergo"):
+        root = '"${HOME:?}/.fx/skills"'
+        other_roots = '"$PWD/.fx/skills" "$HOME/.agents/skills" "$PWD/.agents/skills"'
     elif profile == "codex":
         root = '"${HOME:?}/.agents/skills"'
         other_roots = ('"${CODEX_HOME:?}/skills" "$PWD/.agents/skills" '
