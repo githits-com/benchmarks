@@ -14,6 +14,23 @@ from harbor.publisher.packager import Packager
 ROOT = Path(__file__).resolve().parent
 
 
+def default_tasks_dir(version):
+    return ROOT / ("downloads-fx" if version == "v1.0.3" else "downloads") / "upstream-bench"
+
+
+def dataset_lock(version):
+    if version == "v1.0.2":
+        path = ROOT / "dataset.lock.json"
+    elif version == "v1.0.3":
+        path = ROOT / "results/fx-2026-12/dataset.lock.json"
+    else:
+        raise ValueError(f"Unknown dataset version {version}")
+    lock = json.loads(path.read_bytes())
+    if lock["ref"] != version:
+        raise ValueError(f"Unexpected dataset version in {path}")
+    return lock
+
+
 def task_directory(directory, name, entry):
     package = entry.get("package", f"githits/{name}")
     match = re.fullmatch(r"[a-z0-9-]+/([a-z0-9-]+)", package)
@@ -64,15 +81,17 @@ def stage_task(source, destination, digest):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--tasks-dir", type=Path, default=ROOT / "downloads/upstream-bench")
+    parser.add_argument("--version", choices=("v1.0.2", "v1.0.3"), default="v1.0.2")
+    parser.add_argument("--tasks-dir", type=Path)
     parser.add_argument("--output", type=Path, required=True, help="New directory for staged packages")
     parser.add_argument("--task", action="append", help="Benchmark task name, repeatable; defaults to all 36")
     args = parser.parse_args()
-    tasks = json.loads((ROOT / "dataset.lock.json").read_bytes())["tasks"]
+    tasks = dataset_lock(args.version)["tasks"]
     names = sorted(tasks if args.task is None else set(args.task))
     if set(names) - tasks.keys():
         parser.error("Unknown task name")
-    directory, output = args.tasks_dir.resolve(), args.output.resolve()
+    directory = (args.tasks_dir or default_tasks_dir(args.version)).resolve()
+    output = args.output.resolve()
     if output.is_relative_to(directory):
         parser.error("Choose an output directory outside the download")
     output.mkdir(parents=True, exist_ok=False)

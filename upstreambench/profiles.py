@@ -4,10 +4,11 @@ import json
 from pathlib import Path
 
 from benchmark_agents.claude_githits import CLI_SKILL_FILES
+from benchmark_agents.fx_githits import MODELS as FX_MODELS
 
 ROOT = Path(__file__).resolve().parent
-MODELS = {"codex": "gpt-6.2-sol", "claude": "anthropic/claude-opus-5-5"}
-VERSIONS = {"codex": "0.171.0", "claude": "2.1.330"}
+MODELS = {"codex": "gpt-6.2-sol", "claude": "anthropic/claude-opus-5-5", **FX_MODELS}
+VERSIONS = {"codex": "0.171.0", "claude": "2.1.330", **dict.fromkeys(FX_MODELS, "0.0.18")}
 GITHITS_ENV = {
     "GITHITS_API_TOKEN": "${GITHITS_TOKEN}",
     "GITHITS_DISABLE_UPDATE_CHECK": "1",
@@ -36,7 +37,15 @@ def agent_config(profile, treatment, template):
     options = {"version": VERSIONS[profile], "reasoning_effort": "high",
                "prompt_template_path": str(template)}
     agent = {"model_name": MODELS[profile], "kwargs": options}
-    if profile == "claude":
+    if profile in FX_MODELS:
+        adapter = "FxWithGitHitsCLI" if treatment else "FxPinned"
+        agent["import_path"] = "benchmark_agents.fx_githits:" + adapter
+        if profile == "fx-deepseek":
+            agent["env"] = {"AI_GATEWAY_API_KEY": "${MODAL_PROXY_TOKEN}",
+                            "FX_BASE_URL": "${MODAL_DEEPSEEK_BASE_URL}"}
+        else:
+            agent["env"] = {"AI_GATEWAY_API_KEY": "${AI_GATEWAY_API_KEY}"}
+    elif profile == "claude":
         adapter = "ClaudeWithGitHitsCLI" if treatment else "ClaudeCodePinned"
         agent["import_path"] = "benchmark_agents.claude_githits:" + adapter
         agent["env"] = {"CLAUDE_FORCE_OAUTH": "1", "CLAUDE_CODE_OAUTH_TOKEN": "${CLAUDE_CODE_OAUTH_TOKEN}",
