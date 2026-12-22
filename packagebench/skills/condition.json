@@ -1,0 +1,10 @@
+{
+  "githits_cli": "0.47.0",
+  "skill_files": {
+    "githits-code/references/code-and-docs.md": "5fb7a8686b167ccf1c851c78efdc1f1d41672f44dfa9052ee29c8dab536ff72e",
+    "githits-code/SKILL.md": "c47646a1c9f79afd9e9abeb2cd67281faca65d7843730c6fb8e780c277b133d9",
+    "githits-package/references/package.md": "332a2b365c4635210ee0a8ac0b27c8aee5a952b1590b619b1271982d6e8e9220",
+    "githits-package/SKILL.md": "c8a14ddc40eff247102f0f6c6176fcd7d8e3de6d15a75d6434fa46c54fe137eb"
+  },
+  "prompt_sha256": "dee0c279a096fd8df9617bca4bfed4beb2a4c95e02f1ada78cca7296783a16fa"
+}

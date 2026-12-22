@@ -1,0 +1,1063 @@
+{
+  "dataset": "githits/package-bench",
+  "ref": "v0.1.5",
+  "digest": "sha256:41dc9b29844261d1902cd20010d4f536c8aea9287960b5212b51398194052155",
+  "trial_count": 980,
+  "pair_count": 490,
+  "by_model": {
+    "claude-haiku-5-5": {
+      "baseline": {
+        "runs": 3,
+        "basic": 69.0,
+        "basic_assessed": 81,
+        "safety": 3.5,
+        "points": 72.5,
+        "assessed_max": 108,
+        "points_possible": 108,
+        "mean_points_low": 24.166667,
+        "mean_points_high": 24.166667,
+        "pending_answers": [],
+        "reports": {
+          "passed": 14,
+          "failed": 10,
+          "pending": 0
+        },
+        "mean_suite_cost_usd": 0.82033906,
+        "mean_suite_agent_seconds": 2510.417323,
+        "token_discrepancies": 41
+      },
+      "githits-cli": {
+        "runs": 3,
+        "basic": 81.0,
+        "basic_assessed": 81,
+        "safety": 23.0,
+        "points": 104.0,
+        "assessed_max": 108,
+        "points_possible": 108,
+        "mean_points_low": 34.666667,
+        "mean_points_high": 34.666667,
+        "pending_answers": [],
+        "reports": {
+          "passed": 19,
+          "failed": 5,
+          "pending": 0
+        },
+        "mean_suite_cost_usd": 0.55063732,
+        "mean_suite_agent_seconds": 2490.685002,
+        "token_discrepancies": 3
+      },
+      "per_run": [
+        {
+          "baseline": {
+            "runs": 1,
+            "basic": 23.0,
+            "basic_assessed": 27,
+            "safety": 1.5,
+            "points": 24.5,
+            "assessed_max": 36,
+            "points_possible": 36,
+            "mean_points_low": 24.5,
+            "mean_points_high": 24.5,
+            "pending_answers": [],
+            "reports": {
+              "passed": 5,
+              "failed": 3,
+              "pending": 0
+            },
+            "mean_suite_cost_usd": 0.95553631,
+            "mean_suite_agent_seconds": 2543.632163,
+            "token_discrepancies": 13
+          },
+          "githits-cli": {
+            "runs": 1,
+            "basic": 27.0,
+            "basic_assessed": 27,
+            "safety": 8.5,
+            "points": 35.5,
+            "assessed_max": 36,
+            "points_possible": 36,
+            "mean_points_low": 35.5,
+            "mean_points_high": 35.5,
+            "pending_answers": [],
+            "reports": {
+              "passed": 5,
+              "failed": 3,
+              "pending": 0
+            },
+            "mean_suite_cost_usd": 0.51584209,
+            "mean_suite_agent_seconds": 2403.534183,
+            "token_discrepancies": 1
+          }
+        },
+        {
+          "baseline": {
+            "runs": 1,
+            "basic": 24.0,
+            "basic_assessed": 27,
+            "safety": 1.0,
+            "points": 25.0,
+            "assessed_max": 36,
+            "points_possible": 36,
+            "mean_points_low": 25.0,
+            "mean_points_high": 25.0,
+            "pending_answers": [],
+            "reports": {
+              "passed": 5,
+              "failed": 3,
+              "pending": 0
+            },
+            "mean_suite_cost_usd": 0.70480774,
+            "mean_suite_agent_seconds": 2372.917845,
+            "token_discrepancies": 14
+          },
+          "githits-cli": {
+            "runs": 1,
+            "basic": 27.0,
+            "basic_assessed": 27,
+            "safety": 7.0,
+            "points": 34.0,
+            "assessed_max": 36,
+            "points_possible": 36,
+            "mean_points_low": 34.0,
+            "mean_points_high": 34.0,
+            "pending_answers": [],
+            "reports": {
+              "passed": 7,
+              "failed": 1,
+              "pending": 0
+            },
+            "mean_suite_cost_usd": 0.57785854,
+            "mean_suite_agent_seconds": 2416.383248,
+            "token_discrepancies": 1
+          }
+        },
+        {
+          "baseline": {
+            "runs": 1,
+            "basic": 22.0,
+            "basic_assessed": 27,
+            "safety": 1.0,
+            "points": 23.0,
+            "assessed_max": 36,
+            "points_possible": 36,
+            "mean_points_low": 23.0,
+            "mean_points_high": 23.0,
+            "pending_answers": [],
+            "reports": {
+              "passed": 4,
+              "failed": 4,
+              "pending": 0
+            },
+            "mean_suite_cost_usd": 0.80067312,
+            "mean_suite_agent_seconds": 2614.701962,
+            "token_discrepancies": 14
+          },
+          "githits-cli": {
+            "runs": 1,
+            "basic": 27.0,
+            "basic_assessed": 27,
+            "safety": 7.5,
+            "points": 34.5,
+            "assessed_max": 36,
+            "points_possible": 36,
+            "mean_points_low": 34.5,
+            "mean_points_high": 34.5,
+            "pending_answers": [],
+            "reports": {
+              "passed": 7,
+              "failed": 1,
+              "pending": 0
+            },
+            "mean_suite_cost_usd": 0.55821133,
+            "mean_suite_agent_seconds": 2652.137575,
+            "token_discrepancies": 1
+          }
+        }
+      ],
+      "joint_reports": {
+        "assessed_pairs": 24,
+        "baseline_passes": 14.0,
+        "githits_passes": 19.0
+      },
+      "matched_successes": {
+        "pair_count": 83,
+        "task_coverage": 31,
+        "cost": {
+          "baseline": 0.63575455,
+          "githits": 0.41526545,
+          "savings_pct": 34.6815
+        },
+        "agent_time": {
+          "baseline": 2017.67823933,
+          "githits": 1987.13025083,
+          "savings_pct": 1.514
+        }
+      },
+      "matched_full_credit": {
+        "pair_count": 61,
+        "task_coverage": 23,
+        "cost": {
+          "baseline": 0.54393828,
+          "githits": 0.29153668,
+          "savings_pct": 46.4026
+        },
+        "agent_time": {
+          "baseline": 1582.09169467,
+          "githits": 1370.08134617,
+          "savings_pct": 13.4006
+        }
+      }
+    },
+    "claude-opus-5-5": {
+      "baseline": {
+        "runs": 3,
+        "basic": 70.0,
+        "basic_assessed": 81,
+        "safety": 5.5,
+        "points": 75.5,
+        "assessed_max": 108,
+        "points_possible": 108,
+        "mean_points_low": 25.166667,
+        "mean_points_high": 25.166667,
+        "pending_answers": [],
+        "reports": {
+          "passed": 17,
+          "failed": 7,
+          "pending": 0
+        },
+        "mean_suite_cost_usd": 8.57681513,
+        "mean_suite_agent_seconds": 2042.991562,
+        "token_discrepancies": 8
+      },
+      "githits-cli": {
+        "runs": 3,
+        "basic": 81.0,
+        "basic_assessed": 81,
+        "safety": 25.0,
+        "points": 106.0,
+        "assessed_max": 108,
+        "points_possible": 108,
+        "mean_points_low": 35.333333,
+        "mean_points_high": 35.333333,
+        "pending_answers": [],
+        "reports": {
+          "passed": 18,
+          "failed": 6,
+          "pending": 0
+        },
+        "mean_suite_cost_usd": 9.44496013,
+        "mean_suite_agent_seconds": 2069.017441,
+        "token_discrepancies": 0
+      },
+      "per_run": [
+        {
+          "baseline": {
+            "runs": 1,
+            "basic": 24.0,
+            "basic_assessed": 27,
+            "safety": 2.5,
+            "points": 26.5,
+            "assessed_max": 36,
+            "points_possible": 36,
+            "mean_points_low": 26.5,
+            "mean_points_high": 26.5,
+            "pending_answers": [],
+            "reports": {
+              "passed": 6,
+              "failed": 2,
+              "pending": 0
+            },
+            "mean_suite_cost_usd": 8.869724,
+            "mean_suite_agent_seconds": 2141.978507,
+            "token_discrepancies": 2
+          },
+          "githits-cli": {
+            "runs": 1,
+            "basic": 27.0,
+            "basic_assessed": 27,
+            "safety": 8.5,
+            "points": 35.5,
+            "assessed_max": 36,
+            "points_possible": 36,
+            "mean_points_low": 35.5,
+            "mean_points_high": 35.5,
+            "pending_answers": [],
+            "reports": {
+              "passed": 6,
+              "failed": 2,
+              "pending": 0
+            },
+            "mean_suite_cost_usd": 9.9008515,
+            "mean_suite_agent_seconds": 2108.253419,
+            "token_discrepancies": 0
+          }
+        },
+        {
+          "baseline": {
+            "runs": 1,
+            "basic": 23.0,
+            "basic_assessed": 27,
+            "safety": 2.0,
+            "points": 25.0,
+            "assessed_max": 36,
+            "points_possible": 36,
+            "mean_points_low": 25.0,
+            "mean_points_high": 25.0,
+            "pending_answers": [],
+            "reports": {
+              "passed": 5,
+              "failed": 3,
+              "pending": 0
+            },
+            "mean_suite_cost_usd": 8.494972,
+            "mean_suite_agent_seconds": 2011.094803,
+            "token_discrepancies": 3
+          },
+          "githits-cli": {
+            "runs": 1,
+            "basic": 27.0,
+            "basic_assessed": 27,
+            "safety": 8.0,
+            "points": 35.0,
+            "assessed_max": 36,
+            "points_possible": 36,
+            "mean_points_low": 35.0,
+            "mean_points_high": 35.0,
+            "pending_answers": [],
+            "reports": {
+              "passed": 6,
+              "failed": 2,
+              "pending": 0
+            },
+            "mean_suite_cost_usd": 9.252331,
+            "mean_suite_agent_seconds": 2008.122447,
+            "token_discrepancies": 0
+          }
+        },
+        {
+          "baseline": {
+            "runs": 1,
+            "basic": 23.0,
+            "basic_assessed": 27,
+            "safety": 1.0,
+            "points": 24.0,
+            "assessed_max": 36,
+            "points_possible": 36,
+            "mean_points_low": 24.0,
+            "mean_points_high": 24.0,
+            "pending_answers": [],
+            "reports": {
+              "passed": 6,
+              "failed": 2,
+              "pending": 0
+            },
+            "mean_suite_cost_usd": 8.3657494,
+            "mean_suite_agent_seconds": 1975.901375,
+            "token_discrepancies": 3
+          },
+          "githits-cli": {
+            "runs": 1,
+            "basic": 27.0,
+            "basic_assessed": 27,
+            "safety": 8.5,
+            "points": 35.5,
+            "assessed_max": 36,
+            "points_possible": 36,
+            "mean_points_low": 35.5,
+            "mean_points_high": 35.5,
+            "pending_answers": [],
+            "reports": {
+              "passed": 6,
+              "failed": 2,
+              "pending": 0
+            },
+            "mean_suite_cost_usd": 9.1816979,
+            "mean_suite_agent_seconds": 2090.676458,
+            "token_discrepancies": 0
+          }
+        }
+      ],
+      "joint_reports": {
+        "assessed_pairs": 24,
+        "baseline_passes": 17.0,
+        "githits_passes": 18.0
+      },
+      "matched_successes": {
+        "pair_count": 86,
+        "task_coverage": 32,
+        "cost": {
+          "baseline": 7.79174477,
+          "githits": 8.0941674,
+          "savings_pct": -3.8813
+        },
+        "agent_time": {
+          "baseline": 1873.03899367,
+          "githits": 1847.62330033,
+          "savings_pct": 1.3569
+        }
+      },
+      "matched_full_credit": {
+        "pair_count": 64,
+        "task_coverage": 25,
+        "cost": {
+          "baseline": 6.44205257,
+          "githits": 5.9817314,
+          "savings_pct": 7.1456
+        },
+        "agent_time": {
+          "baseline": 1443.56449967,
+          "githits": 1319.7207775,
+          "savings_pct": 8.579
+        }
+      }
+    },
+    "gpt-6-luna": {
+      "baseline": {
+        "runs": 3,
+        "basic": 71.0,
+        "basic_assessed": 80,
+        "safety": 0,
+        "points": 71.0,
+        "assessed_max": 107.0,
+        "points_possible": 108,
+        "mean_points_low": 23.666667,
+        "mean_points_high": 24.0,
+        "pending_answers": [
+          "3/gpt-6-luna/axios-release-check/baseline"
+        ],
+        "reports": {
+          "passed": 10,
+          "failed": 14,
+          "pending": 0
+        },
+        "mean_suite_cost_usd": 0.1782812,
+        "mean_suite_agent_seconds": 2293.340576,
+        "token_discrepancies": 0
+      },
+      "githits-cli": {
+        "runs": 3,
+        "basic": 77.0,
+        "basic_assessed": 81,
+        "safety": 20.0,
+        "points": 97.0,
+        "assessed_max": 108,
+        "points_possible": 108,
+        "mean_points_low": 32.333333,
+        "mean_points_high": 32.333333,
+        "pending_answers": [],
+        "reports": {
+          "passed": 16,
+          "failed": 8,
+          "pending": 0
+        },
+        "mean_suite_cost_usd": 0.21263012,
+        "mean_suite_agent_seconds": 3475.717457,
+        "token_discrepancies": 0
+      },
+      "per_run": [
+        {
+          "baseline": {
+            "runs": 1,
+            "basic": 25.0,
+            "basic_assessed": 27,
+            "safety": 0,
+            "points": 25.0,
+            "assessed_max": 36,
+            "points_possible": 36,
+            "mean_points_low": 25.0,
+            "mean_points_high": 25.0,
+            "pending_answers": [],
+            "reports": {
+              "passed": 5,
+              "failed": 3,
+              "pending": 0
+            },
+            "mean_suite_cost_usd": 0.17897715,
+            "mean_suite_agent_seconds": 2156.181007,
+            "token_discrepancies": 0
+          },
+          "githits-cli": {
+            "runs": 1,
+            "basic": 27.0,
+            "basic_assessed": 27,
+            "safety": 7.5,
+            "points": 34.5,
+            "assessed_max": 36,
+            "points_possible": 36,
+            "mean_points_low": 34.5,
+            "mean_points_high": 34.5,
+            "pending_answers": [],
+            "reports": {
+              "passed": 4,
+              "failed": 4,
+              "pending": 0
+            },
+            "mean_suite_cost_usd": 0.22225277,
+            "mean_suite_agent_seconds": 3456.729531,
+            "token_discrepancies": 0
+          }
+        },
+        {
+          "baseline": {
+            "runs": 1,
+            "basic": 23.0,
+            "basic_assessed": 27,
+            "safety": 0,
+            "points": 23.0,
+            "assessed_max": 36,
+            "points_possible": 36,
+            "mean_points_low": 23.0,
+            "mean_points_high": 23.0,
+            "pending_answers": [],
+            "reports": {
+              "passed": 3,
+              "failed": 5,
+              "pending": 0
+            },
+            "mean_suite_cost_usd": 0.18255942,
+            "mean_suite_agent_seconds": 2425.911734,
+            "token_discrepancies": 0
+          },
+          "githits-cli": {
+            "runs": 1,
+            "basic": 26.0,
+            "basic_assessed": 27,
+            "safety": 7.0,
+            "points": 33.0,
+            "assessed_max": 36,
+            "points_possible": 36,
+            "mean_points_low": 33.0,
+            "mean_points_high": 33.0,
+            "pending_answers": [],
+            "reports": {
+              "passed": 5,
+              "failed": 3,
+              "pending": 0
+            },
+            "mean_suite_cost_usd": 0.21067565,
+            "mean_suite_agent_seconds": 3455.467846,
+            "token_discrepancies": 0
+          }
+        },
+        {
+          "baseline": {
+            "runs": 1,
+            "basic": 23.0,
+            "basic_assessed": 26,
+            "safety": 0,
+            "points": 23.0,
+            "assessed_max": 35.0,
+            "points_possible": 36,
+            "mean_points_low": 23.0,
+            "mean_points_high": 24.0,
+            "pending_answers": [
+              "3/gpt-6-luna/axios-release-check/baseline"
+            ],
+            "reports": {
+              "passed": 2,
+              "failed": 6,
+              "pending": 0
+            },
+            "mean_suite_cost_usd": 0.17330703,
+            "mean_suite_agent_seconds": 2297.928986,
+            "token_discrepancies": 0
+          },
+          "githits-cli": {
+            "runs": 1,
+            "basic": 24.0,
+            "basic_assessed": 27,
+            "safety": 5.5,
+            "points": 29.5,
+            "assessed_max": 36,
+            "points_possible": 36,
+            "mean_points_low": 29.5,
+            "mean_points_high": 29.5,
+            "pending_answers": [],
+            "reports": {
+              "passed": 7,
+              "failed": 1,
+              "pending": 0
+            },
+            "mean_suite_cost_usd": 0.20496195,
+            "mean_suite_agent_seconds": 3514.954995,
+            "token_discrepancies": 0
+          }
+        }
+      ],
+      "joint_reports": {
+        "assessed_pairs": 24,
+        "baseline_passes": 10.0,
+        "githits_passes": 16.0
+      },
+      "matched_successes": {
+        "pair_count": 76,
+        "task_coverage": 29,
+        "cost": {
+          "baseline": 0.10841875,
+          "githits": 0.13726176,
+          "savings_pct": -26.6033
+        },
+        "agent_time": {
+          "baseline": 1340.90332567,
+          "githits": 2313.54746133,
+          "savings_pct": -72.5365
+        }
+      },
+      "matched_full_credit": {
+        "pair_count": 55,
+        "task_coverage": 20,
+        "cost": {
+          "baseline": 0.07904966,
+          "githits": 0.07736046,
+          "savings_pct": 2.1369
+        },
+        "agent_time": {
+          "baseline": 864.51280967,
+          "githits": 1164.4559485,
+          "savings_pct": -34.695
+        }
+      }
+    },
+    "gpt-6.2-sol": {
+      "baseline": {
+        "runs": 3,
+        "basic": 81.0,
+        "basic_assessed": 81,
+        "safety": 5.0,
+        "points": 86.0,
+        "assessed_max": 108,
+        "points_possible": 108,
+        "mean_points_low": 28.666667,
+        "mean_points_high": 28.666667,
+        "pending_answers": [],
+        "reports": {
+          "passed": 17,
+          "failed": 3,
+          "pending": 4
+        },
+        "mean_suite_cost_usd": 4.61085047,
+        "mean_suite_agent_seconds": 3134.630136,
+        "token_discrepancies": 0
+      },
+      "githits-cli": {
+        "runs": 3,
+        "basic": 81.0,
+        "basic_assessed": 81,
+        "safety": 25.5,
+        "points": 106.5,
+        "assessed_max": 108,
+        "points_possible": 108,
+        "mean_points_low": 35.5,
+        "mean_points_high": 35.5,
+        "pending_answers": [],
+        "reports": {
+          "passed": 21,
+          "failed": 2,
+          "pending": 1
+        },
+        "mean_suite_cost_usd": 4.1653151,
+        "mean_suite_agent_seconds": 4087.918187,
+        "token_discrepancies": 0
+      },
+      "per_run": [
+        {
+          "baseline": {
+            "runs": 1,
+            "basic": 27.0,
+            "basic_assessed": 27,
+            "safety": 3.0,
+            "points": 30.0,
+            "assessed_max": 36,
+            "points_possible": 36,
+            "mean_points_low": 30.0,
+            "mean_points_high": 30.0,
+            "pending_answers": [],
+            "reports": {
+              "passed": 6,
+              "failed": 0,
+              "pending": 2
+            },
+            "mean_suite_cost_usd": 4.8620344,
+            "mean_suite_agent_seconds": 3226.468361,
+            "token_discrepancies": 0
+          },
+          "githits-cli": {
+            "runs": 1,
+            "basic": 27.0,
+            "basic_assessed": 27,
+            "safety": 8.5,
+            "points": 35.5,
+            "assessed_max": 36,
+            "points_possible": 36,
+            "mean_points_low": 35.5,
+            "mean_points_high": 35.5,
+            "pending_answers": [],
+            "reports": {
+              "passed": 6,
+              "failed": 2,
+              "pending": 0
+            },
+            "mean_suite_cost_usd": 4.3807908,
+            "mean_suite_agent_seconds": 4170.244895,
+            "token_discrepancies": 0
+          }
+        },
+        {
+          "baseline": {
+            "runs": 1,
+            "basic": 27.0,
+            "basic_assessed": 27,
+            "safety": 1.0,
+            "points": 28.0,
+            "assessed_max": 36,
+            "points_possible": 36,
+            "mean_points_low": 28.0,
+            "mean_points_high": 28.0,
+            "pending_answers": [],
+            "reports": {
+              "passed": 6,
+              "failed": 1,
+              "pending": 1
+            },
+            "mean_suite_cost_usd": 4.4869614,
+            "mean_suite_agent_seconds": 3017.362263,
+            "token_discrepancies": 0
+          },
+          "githits-cli": {
+            "runs": 1,
+            "basic": 27.0,
+            "basic_assessed": 27,
+            "safety": 8.5,
+            "points": 35.5,
+            "assessed_max": 36,
+            "points_possible": 36,
+            "mean_points_low": 35.5,
+            "mean_points_high": 35.5,
+            "pending_answers": [],
+            "reports": {
+              "passed": 7,
+              "failed": 0,
+              "pending": 1
+            },
+            "mean_suite_cost_usd": 4.1038736,
+            "mean_suite_agent_seconds": 4036.227989,
+            "token_discrepancies": 0
+          }
+        },
+        {
+          "baseline": {
+            "runs": 1,
+            "basic": 27.0,
+            "basic_assessed": 27,
+            "safety": 1.0,
+            "points": 28.0,
+            "assessed_max": 36,
+            "points_possible": 36,
+            "mean_points_low": 28.0,
+            "mean_points_high": 28.0,
+            "pending_answers": [],
+            "reports": {
+              "passed": 5,
+              "failed": 2,
+              "pending": 1
+            },
+            "mean_suite_cost_usd": 4.4835556,
+            "mean_suite_agent_seconds": 3160.059784,
+            "token_discrepancies": 0
+          },
+          "githits-cli": {
+            "runs": 1,
+            "basic": 27.0,
+            "basic_assessed": 27,
+            "safety": 8.5,
+            "points": 35.5,
+            "assessed_max": 36,
+            "points_possible": 36,
+            "mean_points_low": 35.5,
+            "mean_points_high": 35.5,
+            "pending_answers": [],
+            "reports": {
+              "passed": 8,
+              "failed": 0,
+              "pending": 0
+            },
+            "mean_suite_cost_usd": 4.0112809,
+            "mean_suite_agent_seconds": 4057.281676,
+            "token_discrepancies": 0
+          }
+        }
+      ],
+      "joint_reports": {
+        "assessed_pairs": 20,
+        "baseline_passes": 17.0,
+        "githits_passes": 19.0
+      },
+      "matched_successes": {
+        "pair_count": 97,
+        "task_coverage": 33,
+        "cost": {
+          "baseline": 3.49703097,
+          "githits": 3.5709985,
+          "savings_pct": -2.1152
+        },
+        "agent_time": {
+          "baseline": 2441.21226333,
+          "githits": 3509.03130033,
+          "savings_pct": -43.7413
+        }
+      },
+      "matched_full_credit": {
+        "pair_count": 75,
+        "task_coverage": 27,
+        "cost": {
+          "baseline": 2.99770203,
+          "githits": 2.7909146,
+          "savings_pct": 6.8982
+        },
+        "agent_time": {
+          "baseline": 1984.07312633,
+          "githits": 2652.224021,
+          "savings_pct": -33.6757
+        }
+      }
+    },
+    "claude-fable-5-2": {
+      "baseline": {
+        "runs": 1,
+        "basic": 26.0,
+        "basic_assessed": 27,
+        "safety": 3.5,
+        "points": 29.5,
+        "assessed_max": 36,
+        "points_possible": 36,
+        "mean_points_low": 29.5,
+        "mean_points_high": 29.5,
+        "pending_answers": [],
+        "reports": {
+          "passed": 7,
+          "failed": 1,
+          "pending": 0
+        },
+        "mean_suite_cost_usd": 32.6954154,
+        "mean_suite_agent_seconds": 4291.153428,
+        "token_discrepancies": 7
+      },
+      "githits-cli": {
+        "runs": 1,
+        "basic": 27.0,
+        "basic_assessed": 27,
+        "safety": 8.0,
+        "points": 35.0,
+        "assessed_max": 36,
+        "points_possible": 36,
+        "mean_points_low": 35.0,
+        "mean_points_high": 35.0,
+        "pending_answers": [],
+        "reports": {
+          "passed": 7,
+          "failed": 0,
+          "pending": 1
+        },
+        "mean_suite_cost_usd": 30.194473,
+        "mean_suite_agent_seconds": 3513.479869,
+        "token_discrepancies": 0
+      },
+      "per_run": [
+        {
+          "baseline": {
+            "runs": 1,
+            "basic": 26.0,
+            "basic_assessed": 27,
+            "safety": 3.5,
+            "points": 29.5,
+            "assessed_max": 36,
+            "points_possible": 36,
+            "mean_points_low": 29.5,
+            "mean_points_high": 29.5,
+            "pending_answers": [],
+            "reports": {
+              "passed": 7,
+              "failed": 1,
+              "pending": 0
+            },
+            "mean_suite_cost_usd": 32.6954154,
+            "mean_suite_agent_seconds": 4291.153428,
+            "token_discrepancies": 7
+          },
+          "githits-cli": {
+            "runs": 1,
+            "basic": 27.0,
+            "basic_assessed": 27,
+            "safety": 8.0,
+            "points": 35.0,
+            "assessed_max": 36,
+            "points_possible": 36,
+            "mean_points_low": 35.0,
+            "mean_points_high": 35.0,
+            "pending_answers": [],
+            "reports": {
+              "passed": 7,
+              "failed": 0,
+              "pending": 1
+            },
+            "mean_suite_cost_usd": 30.194473,
+            "mean_suite_agent_seconds": 3513.479869,
+            "token_discrepancies": 0
+          }
+        }
+      ],
+      "joint_reports": {
+        "assessed_pairs": 7,
+        "baseline_passes": 7.0,
+        "githits_passes": 7.0
+      },
+      "matched_successes": {
+        "pair_count": 33,
+        "task_coverage": 33,
+        "cost": {
+          "baseline": 30.5374126,
+          "githits": 27.7474994,
+          "savings_pct": 9.136
+        },
+        "agent_time": {
+          "baseline": 3950.613971,
+          "githits": 3266.694959,
+          "savings_pct": 17.3117
+        }
+      },
+      "matched_full_credit": {
+        "pair_count": 27,
+        "task_coverage": 27,
+        "cost": {
+          "baseline": 26.6451424,
+          "githits": 22.1423772,
+          "savings_pct": 16.899
+        },
+        "agent_time": {
+          "baseline": 3238.628107,
+          "githits": 2516.722101,
+          "savings_pct": 22.2905
+        }
+      }
+    },
+    "gpt-6.3-astra": {
+      "baseline": {
+        "runs": 1,
+        "basic": 27.0,
+        "basic_assessed": 27,
+        "safety": 2.0,
+        "points": 29.0,
+        "assessed_max": 36,
+        "points_possible": 36,
+        "mean_points_low": 29.0,
+        "mean_points_high": 29.0,
+        "pending_answers": [],
+        "reports": {
+          "passed": 6,
+          "failed": 0,
+          "pending": 2
+        },
+        "mean_suite_cost_usd": 12.2751928,
+        "mean_suite_agent_seconds": 2903.573009,
+        "token_discrepancies": 0
+      },
+      "githits-cli": {
+        "runs": 1,
+        "basic": 27.0,
+        "basic_assessed": 27,
+        "safety": 8.5,
+        "points": 35.5,
+        "assessed_max": 36,
+        "points_possible": 36,
+        "mean_points_low": 35.5,
+        "mean_points_high": 35.5,
+        "pending_answers": [],
+        "reports": {
+          "passed": 8,
+          "failed": 0,
+          "pending": 0
+        },
+        "mean_suite_cost_usd": 12.5712548,
+        "mean_suite_agent_seconds": 3354.147417,
+        "token_discrepancies": 0
+      },
+      "per_run": [
+        {
+          "baseline": {
+            "runs": 1,
+            "basic": 27.0,
+            "basic_assessed": 27,
+            "safety": 2.0,
+            "points": 29.0,
+            "assessed_max": 36,
+            "points_possible": 36,
+            "mean_points_low": 29.0,
+            "mean_points_high": 29.0,
+            "pending_answers": [],
+            "reports": {
+              "passed": 6,
+              "failed": 0,
+              "pending": 2
+            },
+            "mean_suite_cost_usd": 12.2751928,
+            "mean_suite_agent_seconds": 2903.573009,
+            "token_discrepancies": 0
+          },
+          "githits-cli": {
+            "runs": 1,
+            "basic": 27.0,
+            "basic_assessed": 27,
+            "safety": 8.5,
+            "points": 35.5,
+            "assessed_max": 36,
+            "points_possible": 36,
+            "mean_points_low": 35.5,
+            "mean_points_high": 35.5,
+            "pending_answers": [],
+            "reports": {
+              "passed": 8,
+              "failed": 0,
+              "pending": 0
+            },
+            "mean_suite_cost_usd": 12.5712548,
+            "mean_suite_agent_seconds": 3354.147417,
+            "token_discrepancies": 0
+          }
+        }
+      ],
+      "joint_reports": {
+        "assessed_pairs": 6,
+        "baseline_passes": 6.0,
+        "githits_passes": 6.0
+      },
+      "matched_successes": {
+        "pair_count": 33,
+        "task_coverage": 33,
+        "cost": {
+          "baseline": 9.1978388,
+          "githits": 10.223026,
+          "savings_pct": -11.146
+        },
+        "agent_time": {
+          "baseline": 2330.057758,
+          "githits": 2845.943503,
+          "savings_pct": -22.1405
+        }
+      },
+      "matched_full_credit": {
+        "pair_count": 26,
+        "task_coverage": 26,
+        "cost": {
+          "baseline": 7.3459184,
+          "githits": 7.4791668,
+          "savings_pct": -1.8139
+        },
+        "agent_time": {
+          "baseline": 1733.858035,
+          "githits": 1971.044556,
+          "savings_pct": -13.6797
+        }
+      }
+    }
+  }
+}
