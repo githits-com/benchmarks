@@ -1,0 +1,185 @@
+{
+  "package": "githits/package-bench",
+  "ref": "v0.1.5",
+  "digest": "sha256:41dc9b29844261d1902cd20010d4f536c8aea9287960b5212b51398194052155",
+  "manifest_digest": "sha256:39a2263359184f8bfc68450ac1bea309f6842e2f36cdc7aeedba6d0839554ae6",
+  "registry_version": "1.1.0",
+  "revision": 3,
+  "tasks": {
+    "axios-minimal-advisory-upgrade": {
+      "digest": "sha256:8151e176c51b8a27a3db6a22e808b4357d364618882a8473ebb9bea45a1e2dac",
+      "language": "typescript",
+      "package": "githits/packagebench-axios-minimal-advisory-upgrade"
+    },
+    "axios-release-check": {
+      "digest": "sha256:60bbea0b1a80c3815d8f606963026131e8e6336f68cf0c46c911dbae310b7309",
+      "language": "typescript",
+      "package": "githits/packagebench-axios-release-check"
+    },
+    "botocore-runtime-advisory-review": {
+      "digest": "sha256:ccc7ad2039888d6bc4b4be08336e34355b0c5c89941cdb769b0dbfaa382913b6",
+      "language": "python",
+      "package": "githits/packagebench-botocore-runtime-advisory-review"
+    },
+    "build-release-check": {
+      "digest": "sha256:fc655f3004641599911fc43d1156ad74be2ac74e83025a8e2ae1d38761eb9247",
+      "language": "python",
+      "package": "githits/packagebench-build-release-check"
+    },
+    "cheerio-feed-dependency-review": {
+      "digest": "sha256:b0fce5ebc8afe592c9399b2cf0792643cd6bdf3fb42ddba197112e2671c18a75",
+      "language": "typescript",
+      "package": "githits/packagebench-cheerio-feed-dependency-review"
+    },
+    "commons-compress-archive-advisory-upgrade": {
+      "digest": "sha256:b361aefab417179a052a6884f2f5bfbe4fcb573e23534ab5cba58a7006c7783b",
+      "language": "java",
+      "package": "githits/packagebench-commons-compress-archive-advisory-upgrade"
+    },
+    "commons-compress-runtime-upgrade": {
+      "digest": "sha256:16de91847a7501ea8dbf2675edbef49e9ce422582961fbb88fe1f3b25cbf2eee",
+      "language": "java",
+      "package": "githits/packagebench-commons-compress-runtime-upgrade"
+    },
+    "dependency-pr-triage": {
+      "digest": "sha256:903e705cf7edd0b3c99f12795b59f0c41361ad99df24ea395b0d7ceb72ba3439",
+      "language": "typescript",
+      "package": "githits/packagebench-dependency-pr-triage"
+    },
+    "eslint-hooks-peer-selection": {
+      "digest": "sha256:ed03f8179ede9194f703bf9c8a3e0a4af1a0c9e414b5961114e30e1a59ae7936",
+      "language": "typescript",
+      "package": "githits/packagebench-eslint-hooks-peer-selection"
+    },
+    "gateway-release-check": {
+      "digest": "sha256:7340412edb02a3e33d084dc642c70a87224eafd98c89b1cbf06fbab421e87b02",
+      "language": "typescript",
+      "package": "githits/packagebench-gateway-release-check"
+    },
+    "git-transport-applicability": {
+      "digest": "sha256:b27c12e20b4636ad132117b65340094f50fa3ac64b555b4dfc2b14723add33a1",
+      "language": "cpp",
+      "package": "githits/packagebench-git-transport-applicability"
+    },
+    "go-catalog-current-upgrade": {
+      "digest": "sha256:ffe2ef11d5c570b15bc19af3df64b1f29d68cefd2d00827fc63489f35a569852",
+      "language": "go",
+      "package": "githits/packagebench-go-catalog-current-upgrade"
+    },
+    "go-catalog-stable-upgrade": {
+      "digest": "sha256:3779cdb6c9a664c5ad7f4777ba8b1c169bcdb288f39fc6be7f2d605f88708127",
+      "language": "go",
+      "package": "githits/packagebench-go-catalog-stable-upgrade"
+    },
+    "go-sqlite-driver-selection": {
+      "digest": "sha256:ebdda55399ce165c966eb4561c51b38d9fde7c9a5139647ac127cfeb48afbb2f",
+      "language": "go",
+      "package": "githits/packagebench-go-sqlite-driver-selection"
+    },
+    "grpc-netty-shaded-gateway-review": {
+      "digest": "sha256:30be1e72556b7fabbfc72bd67593fc8f2f93577c5e17a7edc6e031c7af70f9c5",
+      "language": "java",
+      "package": "githits/packagebench-grpc-netty-shaded-gateway-review"
+    },
+    "httpx-starlette-wire-upgrade": {
+      "digest": "sha256:b5b1c2613d41536f547c02b412bf28cd07fcaf84c1fe939ad564c9faee8e01ab",
+      "language": "python",
+      "package": "githits/packagebench-httpx-starlette-wire-upgrade"
+    },
+    "jackson-strict-import-upgrade": {
+      "digest": "sha256:7ba102faa118a1394003fbdcafcb714845caa744ff701a5952da01a17a670191",
+      "language": "java",
+      "package": "githits/packagebench-jackson-strict-import-upgrade"
+    },
+    "jason-decimal-upgrade": {
+      "digest": "sha256:b63866a8e9f80ec24ac84d805855bb2c7284fcd59cfa1404a1e04d11f129feed",
+      "language": "elixir",
+      "package": "githits/packagebench-jason-decimal-upgrade"
+    },
+    "jsonschema-settings-validator-selection": {
+      "digest": "sha256:464762ca5fd8d77d457f00c72286fae1242d41f5475c815842207fa33ff1749c",
+      "language": "python",
+      "package": "githits/packagebench-jsonschema-settings-validator-selection"
+    },
+    "libgit2-shipment-applicability": {
+      "digest": "sha256:c1df1c3721e568ce20ed98f065ebdeab306eca5c9c75b088635044392e9dd592",
+      "language": "rust",
+      "package": "githits/packagebench-libgit2-shipment-applicability"
+    },
+    "minizip-shipment-applicability": {
+      "digest": "sha256:5a16b7c20baae9eb5a996226b9af68a4456ce9f5ef5af65327157661eec21902",
+      "language": "cpp",
+      "package": "githits/packagebench-minizip-shipment-applicability"
+    },
+    "multipart-release-check": {
+      "digest": "sha256:01e70e04f93486525cda07895b772d860ddd9721d749783b167658270edc6512",
+      "language": "typescript",
+      "package": "githits/packagebench-multipart-release-check"
+    },
+    "netty-bom-gateway-review": {
+      "digest": "sha256:dca96dd38f6649dc22ba05b096d26f3ff52f9506e00954fe0114e1673c2f0ea2",
+      "language": "java",
+      "package": "githits/packagebench-netty-bom-gateway-review"
+    },
+    "netty-reactor-gateway-review": {
+      "digest": "sha256:dc8b3e325d4960fde03c8ace6c48d4cddffbc6c34b3d26356b62e4feff7acae6",
+      "language": "java",
+      "package": "githits/packagebench-netty-reactor-gateway-review"
+    },
+    "rack-minimal-safe-upgrade": {
+      "digest": "sha256:bbc6e9438e37591f81536b62680ed4f53d4613aedc2616a251c246202951fbfd",
+      "language": "ruby",
+      "package": "githits/packagebench-rack-minimal-safe-upgrade"
+    },
+    "render-release-check": {
+      "digest": "sha256:8e08085eda828812df49ec7416d64b2ed6fe89344062d8808afc5b86eb429436",
+      "language": "typescript",
+      "package": "githits/packagebench-render-release-check"
+    },
+    "requests-release-check": {
+      "digest": "sha256:2b94a4cbc8a0fad6ea030c0f776a85676b3451b594ae5d95f429e89e3f4a2038",
+      "language": "python",
+      "package": "githits/packagebench-requests-release-check"
+    },
+    "router-release-check": {
+      "digest": "sha256:abd2826f7b76c85d606f952a0a238fde07b6ff007de7578c67cb669cb3ec652e",
+      "language": "typescript",
+      "package": "githits/packagebench-router-release-check"
+    },
+    "rustls-ring-client-upgrade": {
+      "digest": "sha256:9400524caa80a669d40af4b8aa23acd853b85f86672e6c6b9dd2a642acc96b62",
+      "language": "rust",
+      "package": "githits/packagebench-rustls-ring-client-upgrade"
+    },
+    "serde-release-check": {
+      "digest": "sha256:d720b1a96bc43c0e161ef394cd18bd0f2d81f22cacbe6734485214f3b1b5586f",
+      "language": "rust",
+      "package": "githits/packagebench-serde-release-check"
+    },
+    "system-commandline-action-upgrade": {
+      "digest": "sha256:1d4875541caa5cd0dcd0d15d4321399b4fdd620941067c149e7ac68cfb86c3f8",
+      "language": "csharp",
+      "package": "githits/packagebench-system-commandline-action-upgrade"
+    },
+    "tokio-rustls-gateway-review": {
+      "digest": "sha256:a6cbb90f499642eb12112835ae2f9001f071db5a5e570a40118c88a441d21f5f",
+      "language": "rust",
+      "package": "githits/packagebench-tokio-rustls-gateway-review"
+    },
+    "tooling-release-check": {
+      "digest": "sha256:c132b1ccac6de6beec348ca88daa50b753dd2077c8c739b87608c37bdcfe3ea9",
+      "language": "python",
+      "package": "githits/packagebench-tooling-release-check"
+    },
+    "upload-release-check": {
+      "digest": "sha256:c7f4e142ebca46be02eba3d188adaabf8e211fbb5113181c2dc4580faafcf7f1",
+      "language": "typescript",
+      "package": "githits/packagebench-upload-release-check"
+    },
+    "webp-shipment-applicability": {
+      "digest": "sha256:264fffa479a761ff3d9451b643c9f542b6ce5da0eb34a65a97bbdd57ec60fe6e",
+      "language": "cpp",
+      "package": "githits/packagebench-webp-shipment-applicability"
+    }
+  }
+}

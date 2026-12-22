@@ -2,3 +2,5 @@
 upstreambench/skills/** -text
 upstreambench/skills/*/prompt.j2 -text whitespace=trailing-space,cr-at-eol
 upstreambench/prompts/shared.md -text
+packagebench/skills/** -text
+packagebench/prompts/** -text

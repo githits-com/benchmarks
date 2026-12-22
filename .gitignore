@@ -6,3 +6,5 @@ __pycache__/
 upstreambench/downloads/
 upstreambench/downloads-fx/
 upstreambench/runs/
+packagebench/downloads/
+packagebench/runs/
